@@ -44,7 +44,7 @@ export default function UsuariosPage() {
 
   if (loading) {
     return (
-      <div className="p-4 max-w-md mx-auto">
+      <div className="p-4 max-w-md mx-auto text-center items-center">
         <p>Cargando...</p>
       </div>
     );
